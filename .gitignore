@@ -1,0 +1,19 @@
+# Ejecutables
+snake_combate
+snake_combate_fixed
+snake_linux
+
+# Archivos compilados
+*.o
+*.out
+*.exe
+
+# Archivos de depuración
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
