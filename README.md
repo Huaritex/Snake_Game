@@ -51,4 +51,4 @@ g++ -o snake_linux main.cpp funciones.cpp -std=c++11
 
 ## Autor
 
-Desarrollado como proyecto de programación en C++
+Desarrollado como proyecto de programación en C++ // Huaritex
